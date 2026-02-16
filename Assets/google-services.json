@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "437966406373",
+    "firebase_url": "https://demtest2-491f3-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "demtest2-491f3",
+    "storage_bucket": "demtest2-491f3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:437966406373:android:2c73cb1b9948f7a3ca0a0c",
+        "android_client_info": {
+          "package_name": "com.DefaultCompany.DemTest2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCusYzpbitQtmp6qw-MoBbNpJ2sv74z_AM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
